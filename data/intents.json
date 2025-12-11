@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "good evening"],
+      "responses": ["Hello!  How can I assist you today?", "Hi!  What can I do for you today?"]
+    },
+    {
+      "tag": "billing",
+      "patterns": ["billing issue", "overcharged", "payment wrong", "bill not correct", "payment failed"],
+      "responses": ["I'm sorry to hear that. Could you provide your billing ID?", "Let me assist you with your billing issue. "]
+    },
+    {
+      "tag": "refund",
+      "patterns": ["refund", "money return", "return payment"],
+      "responses": ["Refunds usually take 5–7 business days. Would you like to check your refund status?"]
+    },
+    {
+      "tag": "technical_support",
+      "patterns": ["app not working", "website error", "can't login", "login failed"],
+      "responses": ["Please try restarting the app and clearing cache. If the issue remains, share the error message."]
+    },
+    {
+      "tag": "farewell",
+      "patterns": ["bye", "goodbye", "see you"],
+      "responses": ["Goodbye!  Have a great day!", "See you soon! "]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["I didn't understand that. Could you rephrase?", "Can you provide more details? I'm here to help 😊"]
+    }
+  ]
+}
